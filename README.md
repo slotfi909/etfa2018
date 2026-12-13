@@ -36,3 +36,21 @@ See  work:
 [3] Serpanos, Dimitrios, and Konstantinos Katsigiannis. "Fuzzing: Cyberphysical System Testing for Security and Dependability."  Computer 54.9 (2021): 86-89.
 
 Code compiled by K. Katsigiannis. For related questions please contact kkatsigiannis@upatras.gr or katsigiannis.kon@gmail.com
+
+## Export archived coverage with Python 3
+
+From the repository root, run:
+
+```sh
+python3 archived_coverage.py > archived-coverage.csv
+```
+
+The export collects the recorded pymodbus 2.3.0 MBAP and PDU coverage
+tables into one CSV. Each row includes the source report path relative
+to the archive's `results/coverage` directory. Counts and percentages
+come directly from the saved reports. The export uses the Python 3
+standard library and does not connect to a Modbus device.
+
+The archived tables come from the 2020 and 2022 runs. They provide a
+baseline for those runs. The repository does not include packet
+captures for rerunning the original ETFA 2018 experiments.
