@@ -1,6 +1,6 @@
 in order to run docker container:
     docker build -t pymodbus-1.4.0-target .
-    docker run --rm --restart always -p 502:502 --name pymodbus_sut pymodbus-1.4.0-target
+    docker run  --restart always -p 502:502 --name pymodbus_sut pymodbus-1.4.0-target
 
 then, run these commands:
     uv python install 3.9
